@@ -1,6 +1,6 @@
 cask "tobira" do
-  version "1.0.0"
-  sha256 "e49f50b726e9ec52d58848124461eae202749bf801732e6637deec1581db9345"
+  version "1.0.1"
+  sha256 "ecd0e00fb49784db64d9cc379ace640387d5201bdc6f5edcc79829a36c9b848b"
 
   url "https://github.com/kumogami-hq/tobira-releases/releases/download/v#{version}/Tobira-#{version}-arm64.zip"
   name "Tobira"
@@ -8,7 +8,7 @@ cask "tobira" do
   homepage "https://github.com/kumogami-hq/tobira-releases"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Tobira.app"
 
