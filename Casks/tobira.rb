@@ -1,6 +1,6 @@
 cask "tobira" do
-  version "1.0.1"
-  sha256 "ecd0e00fb49784db64d9cc379ace640387d5201bdc6f5edcc79829a36c9b848b"
+  version "1.0.2"
+  sha256 "2f462620e2d9fdf106f4d0d6f4816a4ccbf7589e4f226c3e5555639e517cd527"
 
   url "https://github.com/kumogami-hq/tobira-releases/releases/download/v#{version}/Tobira-#{version}-arm64.zip"
   name "Tobira"
